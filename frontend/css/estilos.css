@@ -1,0 +1,334 @@
+/* =========================
+   GENERAL
+========================= */
+
+body{
+    background: #0f172a;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    background: #020617 !important;
+    box-shadow: 0 2px 15px rgba(0,0,0,.4);
+}
+
+.navbar-brand{
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+    linear-gradient(
+        rgba(15,23,42,.85),
+        rgba(15,23,42,.95)
+    ),
+    url("https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1{
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn-custom{
+    padding: 14px 30px;
+    border-radius: 14px;
+    font-weight: 600;
+    margin: 10px;
+    transition: all .3s ease;
+}
+
+.btn-custom:hover{
+    transform: translateY(-4px);
+}
+
+/* =========================
+   TITULOS
+========================= */
+
+.section-title{
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+/* =========================
+   TARJETAS TECNOLOGIAS
+========================= */
+
+.tech-card{
+    background: #1e293b;
+    border-radius: 20px;
+    padding: 30px;
+    height: 100%;
+    text-align: center;
+    border: 1px solid #334155;
+    transition: .3s;
+}
+
+.tech-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.35);
+}
+
+.tech-icon{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   ESTADISTICAS
+========================= */
+
+.stats{
+    background: #020617;
+    padding: 60px 0;
+}
+
+.stat-number{
+    font-size: 3rem;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background: #020617;
+    padding: 25px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size: 2.5rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+    }
+
+    .btn-custom{
+        display: block;
+        width: 100%;
+    }
+
+}
+
+.catalog-card{
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+    border:1px solid #334155;
+    transition:.3s;
+    height:100%;
+}
+
+.catalog-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 30px rgba(0,0,0,.4);
+}
+
+.catalog-image{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    background:#0f172a;
+}
+
+.catalog-body{
+    padding:20px;
+}
+
+.game-title{
+    font-size:1.25rem;
+    font-weight:700;
+    color:white;
+}
+
+.game-info{
+    color:#cbd5e1;
+    margin-bottom:8px;
+}
+
+.badge-genero{
+    background:#2563eb;
+    font-size:.8rem;
+}
+
+.badge-platform{
+    background:#475569;
+    font-size:.8rem;
+}
+
+.game-price{
+    color:#22c55e;
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+.score-badge{
+    background:#f59e0b;
+    color:black;
+    font-weight:bold;
+}
+
+.placeholder-image{
+    height:230px;
+    background:
+    linear-gradient(
+        135deg,
+        #1e293b,
+        #334155
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:4rem;
+}
+
+/* =========================
+   CONSULTAS
+========================= */
+
+.consulta-card{
+    background:#1e293b;
+    border:1px solid #334155;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    height:100%;
+    transition:.3s;
+}
+
+.consulta-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 30px rgba(0,0,0,.4);
+}
+
+.consulta-icon{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.consulta-card h4{
+    color:white;
+    margin-bottom:15px;
+}
+
+.consulta-card p{
+    color:#cbd5e1;
+    min-height:70px;
+}
+
+.resultado-box{
+    background:#1e293b;
+    border:1px solid #334155;
+    border-radius:20px;
+    padding:30px;
+}
+
+#resultadoConsulta{
+    color:#cbd5e1;
+    min-height:120px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+/* =========================
+   RANKING
+========================= */
+
+.ranking-card{
+    background:#1e293b;
+    border:1px solid #334155;
+    border-radius:20px;
+    padding:25px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    transition:.3s;
+    height:100%;
+}
+
+.ranking-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 12px 30px rgba(0,0,0,.4);
+}
+
+.ranking-position{
+    font-size:2rem;
+    font-weight:bold;
+    min-width:120px;
+}
+
+.ranking-content{
+    flex:1;
+}
+
+.ranking-content h3{
+    margin:0;
+    color:white;
+}
+
+.score-box{
+    margin-top:10px;
+    display:inline-block;
+    background:#f59e0b;
+    color:black;
+    font-weight:bold;
+    padding:8px 15px;
+    border-radius:12px;
+}
+
+.top-3{
+    background:
+    linear-gradient(
+        135deg,
+        #1e293b,
+        #334155
+    );
+}
