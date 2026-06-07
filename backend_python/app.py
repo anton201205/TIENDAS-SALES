@@ -43,6 +43,26 @@ def juegos():
         obtener_videojuegos()
     )
 
+@app.route("/prolog/amigos")
+def prolog_amigos():
+
+    resultado = subprocess.run(
+        [
+            "swipl",
+            "-s",
+            "../motor_prolog/consultas.pl",
+            "-g",
+            "recomendado_para_amigos(X),write(X),nl,fail",
+            "-t",
+            "halt"
+        ],
+        capture_output=True,
+        text=True
+    )
+
+    juegos = resultado.stdout.splitlines()
+
+    return jsonify(juegos)
 
 @app.route("/test")
 def test():
@@ -190,6 +210,62 @@ def estadisticas():
             "error": str(e)
         }), 500
 
+@app.route("/prolog/desarrolladoras")
+def prolog_desarrolladoras():
+
+    resultado = subprocess.run(
+        [
+            "swipl",
+            "-s",
+            "../motor_prolog/consultas.pl",
+            "-g",
+            "empresa(X),write(X),nl,fail",
+            "-t",
+            "halt"
+        ],
+        capture_output=True,
+        text=True
+    )
+
+    return jsonify(resultado.stdout.splitlines())
+
+@app.route("/prolog/pc")
+def prolog_pc():
+
+    resultado = subprocess.run(
+        [
+            "swipl",
+            "-s",
+            "../motor_prolog/consultas.pl",
+            "-g",
+            "es_pc(X),write(X),nl,fail",
+            "-t",
+            "halt"
+        ],
+        capture_output=True,
+        text=True
+    )
+
+    return jsonify(resultado.stdout.splitlines())
+    
+@app.route("/prolog/shooter")
+def prolog_shooter():
+
+    resultado = subprocess.run(
+        [
+            "swipl",
+            "-s",
+            "../motor_prolog/consultas.pl",
+            "-g",
+            "es_shooter(X),write(X),nl,fail",
+            "-t",
+            "halt"
+        ],
+        capture_output=True,
+        text=True
+    )
+
+    return jsonify(resultado.stdout.splitlines())
 
 if __name__ == "__main__":
     app.run(debug=True)
